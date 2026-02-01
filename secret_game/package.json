@@ -1,0 +1,41 @@
+{
+  "name": "3d-combat-prototype",
+  "version": "1.0.0",
+  "description": "A complete 3D Babylon.js combat game prototype with capsule fighters, state machines, and tactical combat mechanics",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "serve": "npx serve . -p 8000",
+    "build": "echo 'No build step required - runs directly in browser'",
+    "lint": "echo 'No linting configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "babylonjs",
+    "3d",
+    "game",
+    "combat",
+    "prototype",
+    "javascript",
+    "es6",
+    "webgl"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "bugs": {
+    "url": "."
+  },
+  "homepage": "."
+}
